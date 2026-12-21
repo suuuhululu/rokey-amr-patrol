@@ -360,8 +360,8 @@ ROS 없이 시스템 모니터만 띄우거나, ROS 2 환경에서 빌드 · 테
 <summary>빠른 시작 — 시스템 모니터 실행과 테스트 (ROS 불필요)</summary>
 
 ```bash
-git clone https://github.com/suuuhululu/AMR-patrol-system.git
-cd AMR-patrol-system/src/patrol_sysmon
+git clone https://github.com/suuuhululu/rokey-amr-patrol.git
+cd rokey-amr-patrol/src/patrol_sysmon
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -m unittest discover -s tests    # ROS가 없으면 ROS 수신 테스트 6개는 건너뜀
@@ -435,7 +435,7 @@ ros2 service call /control/resume std_srvs/srv/Trigger
 <summary>폴더 구조</summary>
 
 ```text
-AMR-patrol-system/
+rokey-amr-patrol/
 ├── src/
 │   ├── patrol_interfaces/      공용 계약 (Patrol Action · 메시지 4종 · 서비스 2종)
 │   ├── patrol_amr_interfaces/  AMR 내부 계약 (DetectEvent Action)
